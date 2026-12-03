@@ -13,7 +13,7 @@ include_once(__DIR__ . "/../include/header.php");
 
 <a href="inserir.php">Inserir</a>
 
-<table border="1">
+<table class="table table-bordered table-striped table-hover text-center align-middle">
     <tr>
         <th>ID</th>
         <th>Nome</th>
