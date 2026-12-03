@@ -15,6 +15,8 @@ if (isset($_POST["nome"])) {
     $nome = trim($_POST["nome"]) ? trim($_POST["nome"]) : NULL;
     $apelido = trim($_POST["apelido"]) ? trim($_POST["apelido"]) : NULL;
     $titulo = trim($_POST["titulo"]) ? trim($_POST["titulo"]) : NULL;
+    
+    //tabelas relacionadas
 
     $idCategoria = is_numeric($_POST["categoria"]) ? $_POST["categoria"] : NULL;
     $idEstilo = is_numeric($_POST["estilo"]) ? $_POST["estilo"] : NULL;
