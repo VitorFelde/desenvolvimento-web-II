@@ -53,19 +53,19 @@ class LutadorController {
         $erros = array();
 
         if (empty($lutador->getNome()))
-            array_push($erros, "O nome é obrigatório.");
+            array_push($erros, "O nome é obrigatório");
 
         if (empty($lutador->getApelido()))
-            array_push($erros, "O apelido é obrigatório.");
+            array_push($erros, "O apelido é obrigatório");
 
         if (empty($lutador->getTitulo()))
-            array_push($erros, "O título é obrigatório.");
+            array_push($erros, "O campo de titulo é obrigatório");
 
         if (empty($lutador->getCategoria()->getIdCategoria()))
-            array_push($erros, "A categoria é obrigatória.");
+            array_push($erros, "A categoria é obrigatória");
 
         if (empty($lutador->getEstilo()->getIdEstilo()))
-            array_push($erros, "O estilo é obrigatório.");
+            array_push($erros, "O estilo de luta é obrigatório");
 
         return $erros;
     }
