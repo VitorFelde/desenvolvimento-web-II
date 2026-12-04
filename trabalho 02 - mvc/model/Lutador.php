@@ -7,6 +7,7 @@
         private ?string $nome;
         private ?string $apelido;
         private ?string $titulo;
+        private ?int $peso;
         private Categoria $categoria;
         private Estilo $estilo;
 
@@ -40,6 +41,14 @@
 
         public function setTitulo(?string $titulo){
             $this->titulo = $titulo;
+        }
+        
+        public function getPeso(): ?int{
+            return $this->peso;
+        }
+
+        public function setPeso(?int $peso){
+            $this->peso = $peso;
         }
 
         public function getCategoria(){

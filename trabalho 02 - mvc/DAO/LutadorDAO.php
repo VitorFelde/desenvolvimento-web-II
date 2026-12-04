@@ -14,6 +14,7 @@ class LutadorDAO {
                     lutador.nome,
                     lutador.apelido,
                     lutador.titulo,
+                    lutador.peso,
                     categoria.id AS id_categoria,
                     categoria.cat AS categoria,
                     estilo.id AS id_estilo,
@@ -42,6 +43,7 @@ class LutadorDAO {
                     lutador.nome,
                     lutador.apelido,
                     lutador.titulo,
+                    lutador.peso,
                     categoria.id AS id_categoria,
                     categoria.cat AS categoria,
                     estilo.id AS id_estilo,
@@ -71,7 +73,7 @@ class LutadorDAO {
 
     //funcao para inserir lutadores na lista
     public function inserir(Lutador $lutador){
-        $sql = "INSERT INTO lutador (nome, apelido, titulo, id_categoria, id_estilo) VALUES (?, ?, ?, ?, ?)";
+        $sql = "INSERT INTO lutador (nome, apelido, titulo, peso, id_categoria, id_estilo) VALUES (?, ?, ?, ?, ?, ?)";
 
         try {
             $conn = Connection::getConnection();
@@ -82,6 +84,7 @@ class LutadorDAO {
                 $lutador->getNome(),
                 $lutador->getApelido(),
                 $lutador->getTitulo(),
+                $lutador->getPeso(),
                 $lutador->getCategoria()->getIdCategoria(),
                 $lutador->getEstilo()->getIdEstilo()
             ));
@@ -99,6 +102,7 @@ class LutadorDAO {
                     nome = ?,
                     apelido = ?,
                     titulo = ?,
+                    peso = ?,
                     id_categoria = ?,
                     id_estilo = ?
                 WHERE id = ?";
@@ -112,6 +116,7 @@ class LutadorDAO {
                 $lutador->getNome(),
                 $lutador->getApelido(),
                 $lutador->getTitulo(),
+                $lutador->getPeso(),
                 $lutador->getCategoria()->getIdCategoria(),
                 $lutador->getEstilo()->getIdEstilo(),
                 $lutador->getId()
@@ -156,6 +161,7 @@ class LutadorDAO {
             $lutador->setNome($l["nome"]);
             $lutador->setApelido($l["apelido"]);
             $lutador->setTitulo($l["titulo"]);
+            $lutador->setPeso($l["peso"]);
 
             /*CATEGORIA*/
 

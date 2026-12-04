@@ -15,6 +15,7 @@ if (isset($_POST["nome"])) {
     $nome = trim($_POST["nome"]) ? trim($_POST["nome"]) : NULL;
     $apelido = trim($_POST["apelido"]) ? trim($_POST["apelido"]) : NULL;
     $titulo = trim($_POST["titulo"]) ? trim($_POST["titulo"]) : NULL;
+    $peso = is_numeric($_POST["peso"]) ? ($_POST["peso"]) : 0;
     
     //tabelas relacionadas
 
@@ -27,6 +28,8 @@ if (isset($_POST["nome"])) {
     $lutador->setNome($nome);
     $lutador->setApelido($apelido);
     $lutador->setTitulo($titulo);
+    $lutador->setPeso($peso);
+
 
     $categoria = new Categoria();
     $categoria->setIdCategoria($idCategoria);

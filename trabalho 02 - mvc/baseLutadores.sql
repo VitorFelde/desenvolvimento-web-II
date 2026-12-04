@@ -33,3 +33,5 @@ CREATE TABLE lutador (
     CONSTRAINT fk_lutador_categoria FOREIGN KEY (id_categoria) REFERENCES categoria(id),
     CONSTRAINT fk_lutador_estilo FOREIGN KEY (id_estilo) REFERENCES estilo(id)
 );
+
+ALTER TABLE lutador ADD COLUMN peso INT NOT NULL DEFAULT 0;

@@ -21,6 +21,7 @@ include_once(__DIR__ . "/../include/header.php");
         <th>Categoria</th>
         <th>Estilo</th>
         <th>Título</th>
+        <th>Peso</th>
         <th>Editar</th>
         <th>Excluir</th>
     </tr>
@@ -33,6 +34,7 @@ include_once(__DIR__ . "/../include/header.php");
             <td><?= $l->getCategoria()->getCategoria() ?></td>
             <td><?= $l->getEstilo()->getEstilo() ?></td>
             <td><?= $l->getTitulo() == "S" ? "Sim" : "Não" ?></td>
+            <td><?= $l->getPeso() ?></td>
             <td><a href="alterar.php?id=<?= $l->getId() ?>">Editar</a></td>
             <td><a href="excluir.php?id=<?= $l->getId() ?>" onclick="return confirm('Confirmar exclusão?')">Excluir</a></td>
         </tr>

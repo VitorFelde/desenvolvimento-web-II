@@ -72,6 +72,11 @@ include_once(__DIR__ . "/../include/header.php");
             </div>
 
             <div>
+                <label for="peso" class="form-label">Peso:</label>
+                <input type="number" id="peso" name="peso" placeholder="Digite o peso do seu(ua) lutador(a):" value="<?= $lutador ? $lutador->getPeso() : "" ?>" class="form-control">
+            </div>
+
+            <div>
                 <input type="hidden" name="id" value="<?= $lutador ? $lutador->getId() : 0 ?>">
             </div>
 
